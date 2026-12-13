@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Smoode (Smart Controller for moOde)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0e1116;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #f07022;
+      --border: #30363d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8f9fa;
+        --card: #ffffff;
+        --text: #191c1e;
+        --muted: #57606a;
+        --accent: #c95610;
+        --border: #d0d7de;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.8rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 0.96rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 24px;
+    }
+    hr {
+      border: none;
+      border-top: 2px dashed var(--border);
+      margin: 40px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      App Name: <strong>Smoode (Smart Controller for moOde)</strong><br />
+      Package ID: <code>jp.mtakaiworks.smoode</code><br />
+      Developer: mtakaiworks<br />
+      Effective Date: December 13, 2026
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>Smoode (Smart Controller for moOde)</strong> ("the App"), developed by mtakaiworks ("we", "us"), handles user information. We respect your privacy and designed the App so that you can control your music player without sending personal data to developer-operated servers.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect, transmit, store, or sell your personal information on any developer-operated server.</strong>
+      The App does not require account registration and does not include third-party advertising SDKs, behavioral tracking SDKs, or analytics SDKs.
+    </p>
+
+    <h2>2. Local Network Communication</h2>
+    <p>
+      The App communicates directly with your own moOde audio / MPD (Music Player Daemon) server over your local network (Wi-Fi) via TCP (MPD protocol), HTTP/HTTPS (cover art, audio output switching, CamillaDSP presets, power control, and WebUI), and mDNS/NSD (local server discovery). These communications remain within your local network.
+    </p>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>
+      The following app preferences are stored locally on your device using Android Jetpack DataStore so the App works smoothly:
+    </p>
+    <ul>
+      <li>Server connection profiles you configure (server name, host/IP address, ports, and optional MPD password)</li>
+      <li>Display and playback preferences (theme, volume step, queue behavior, folder start path, custom genre categories, custom artist groups, and cached track ratings)</li>
+      <li>Cached ownership status of optional Google Play supporter items (to display your supporter badge immediately on launch)</li>
+    </ul>
+    <p>
+      You may optionally export or restore your app settings as a JSON file using Android's system file picker or share sheet. If Android Auto Backup is enabled on your device, Android may back up local DataStore preferences to your personal Google account according to your device settings. You can delete all local data at any time by clearing the App's storage or uninstalling the App.
+    </p>
+
+    <h2>4. In-App Purchases (Google Play Billing)</h2>
+    <p>
+      All core music playback and library features are free. The App offers optional one-time in-app purchases ("Support the Developer") processed exclusively through <strong>Google Play Billing</strong>. We do not receive, process, or store your payment card numbers, billing address, or financial credentials. Purchase verification and restoration are handled via Google Play Services in accordance with the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+    </p>
+
+    <h2>5. Demo Mode External Images</h2>
+    <p>
+      When you voluntarily enable <strong>Demo Mode (Virtual moOde)</strong>, sample album artwork images may be loaded over HTTPS from public image URLs (Unsplash) for demonstration purposes.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      The App is not directed to children under the age of 13, and we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us at:<br />
+      Email: <a href="mailto:takai3mobile@gmail.com">takai3mobile@gmail.com</a>
+    </p>
+
+    <hr />
+
+    <h1>プライバシーポリシー（日本語）</h1>
+    <p class="meta">
+      アプリ名: <strong>Smoode (Smart Controller for moOde)</strong><br />
+      パッケージ名: <code>jp.mtakaiworks.smoode</code><br />
+      開発者: mtakaiworks<br />
+      発効日: 2026年12月13日
+    </p>
+
+    <p>
+      本プライバシーポリシーは、mtakaiworks（以下「開発者」）が提供する Android アプリケーション「Smoode (Smart Controller for moOde)」（以下「本アプリ」）における情報の取り扱いについて説明するものです。
+    </p>
+
+    <h2>1. 個人情報の収集について</h2>
+    <p>
+      <strong>本アプリは、開発者が管理する外部サーバーへ利用者の個人情報を収集・送信・保存・販売することは一切ありません。</strong>
+      アカウント登録は不要であり、広告配信 SDK・トラッキング SDK・行動解析 SDK は一切組み込んでいません。
+    </p>
+
+    <h2>2. ローカルネットワーク通信について</h2>
+    <p>
+      本アプリは、利用者自身のローカルネットワーク（Wi-Fi）上にある moOde audio / MPD サーバーと直接通信（MPD TCP 通信、HTTP/HTTPS によるカバーアート・オーディオ出力・CamillaDSP・電源操作・WebUI 連携、および mDNS によるサーバー自動検出）を行います。これらの通信はローカルネットワーク内で完結します。
+    </p>
+
+    <h2>3. 端末内に保存されるデータ</h2>
+    <p>
+      本アプリは以下の設定情報を端末内の Android Jetpack DataStore にローカル保存します。
+    </p>
+    <ul>
+      <li>利用者が登録したサーバー接続プロファイル（サーバー名、ホスト名/IPアドレス、ポート番号、任意の MPD パスワード）</li>
+      <li>表示・操作設定（テーマ、音量ステップ、キュー動作、開始フォルダパス、カスタムジャンル・アーティストグループ設定、楽曲評価キャッシュ）</li>
+      <li>Google Play の任意応援アイテムの所有キャッシュ（起動時のサポーターバッジ即時表示用）</li>
+    </ul>
+    <p>
+      利用者の操作により設定を JSON ファイルとして手動エクスポート／復元することができます。また、端末の Android 自動バックアップが有効な場合、端末設定に従って利用者自身の Google アカウントへローカル設定がバックアップされる場合があります。端末内のデータはアプリのデータ消去またはアンインストールによりいつでも削除できます。
+    </p>
+
+    <h2>4. アプリ内購入（Google Play 課金）について</h2>
+    <p>
+      本アプリの音楽再生・ライブラリ機能はすべて無料で利用できます。任意の応援機能（「Support the Developer」1回限りの購入）は <strong>Google Play 課金システム</strong> を通じて処理されます。クレジットカード番号等の決済情報を開発者が取得・保存することはありません。決済および購入復元には <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> が適用されます。
+    </p>
+
+    <h2>5. デモモードにおける外部画像について</h2>
+    <p>
+      利用者が任意で「Demo Mode (Virtual moOde)」を有効にした場合、サンプルジャケット画像の表示のため HTTPS 経由で公開画像（Unsplash）を読み込むことがあります。
+    </p>
+
+    <h2>6. お子様のプライバシー</h2>
+    <p>
+      本アプリは 13 歳未満のお子様を対象としておらず、お子様から故意に個人情報を収集することはありません。
+    </p>
+
+    <h2>7. プライバシーポリシーの変更</h2>
+    <p>
+      本プライバシーポリシーは必要に応じて改定することがあります。変更後の内容は本ページに掲載した時点で効力を生じます。
+    </p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>
+      本プライバシーポリシーに関するお問い合わせは、以下のメールアドレスまでご連絡ください。<br />
+      メール: <a href="mailto:takai3mobile@gmail.com">takai3mobile@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
